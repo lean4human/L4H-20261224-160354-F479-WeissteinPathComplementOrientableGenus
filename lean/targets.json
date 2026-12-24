@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261224-160354-F479-WeissteinPathComplementOrientableGenus",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e8829f2a3aa6192aff99a009a3935bec7961bb67ff11558720d9e61530cf2aac",
+      "source": {
+        "revision": "be01adb60f55cb4ea06979a40bcc141439474954",
+        "path": "README.md",
+        "sha256": "61e6ac328177c3d90306c76b9bc22011043f9f6c50004f91b537398bbf155997",
+        "authors": [
+          "Eric W. Weisstein"
+        ],
+        "locator": "OEIS A393289, revision 27, lines 3 to 5, genus of the path complement, conjecture and exceptional order",
+        "prior_credit": "Eric W. Weisstein entered the conjecture in revision twenty on July 25, 2026. Open Math Agents credits max-otc for its Lean statement. L-sky’s work in Open Math Agents pull request 302905 establishes genus three at order ten. From order eight it attains the Euler bound for residues zero, four, five, eight and nine modulo twelve, and for orders twelve times a positive integer plus one when that integer is not divisible by three. The reduction still needs the third and fourth groups. The question retains Weisstein’s original range."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G_n$ have vertices $1,\\ldots,n$, with $i$ and $j$ adjacent exactly when $|i-j|>1$. Thus $G_n$ is obtained from $K_n$ by deleting the edges of a spanning path. Write $a(n)$ for the least genus of a closed connected orientable surface in which $G_n$ embeds without crossings. Put $B(n)=\\left\\lceil\\frac{n^2-9n+14}{12}\\right\\rceil$.\n\nIs $a(10)=3$, with $a(n)=B(n)$ for every integer $n\\ge8$ other than $10$?",
+          "title": "Weisstein’s conjecture on the orientable genus of path complements",
+          "value": "At order ten the ceiling is two. The conjecture singles out this order and asks for sharpness at every other order from eight onward."
+        },
+        "zh": {
+          "statement": "设图 $G_n$ 的顶点为 $1,\\ldots,n$，顶点 $i,j$ 相邻当且仅当 $|i-j|>1$。这就是从完全图 $K_n$ 中删去一条经过所有顶点的路径的边后得到的图。记 $a(n)$ 为能将 $G_n$ 无交叉嵌入其中的闭连通可定向曲面的最小亏格。令 $B(n)=\\left\\lceil\\frac{n^2-9n+14}{12}\\right\\rceil$。\n\n是否有 $a(10)=3$，且对所有满足 $n\\ge8$、$n\\ne10$ 的整数 $n$ 都有 $a(n)=B(n)$？",
+          "title": "Weisstein 关于路径补图可定向亏格的猜想",
+          "value": "当顶点数为十时，公式给出二。猜想把这个例外单列，并要求从八阶起的其他每一阶都达到下界。"
+        }
+      }
+    }
+  }
 }
