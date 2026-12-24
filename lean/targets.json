@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "e8829f2a3aa6192aff99a009a3935bec7961bb67ff11558720d9e61530cf2aac",
-      "source": {
-        "revision": "be01adb60f55cb4ea06979a40bcc141439474954",
-        "path": "README.md",
-        "sha256": "61e6ac328177c3d90306c76b9bc22011043f9f6c50004f91b537398bbf155997",
-        "authors": [
-          "Eric W. Weisstein"
-        ],
-        "locator": "OEIS A393289, revision 27, lines 3 to 5, genus of the path complement, conjecture and exceptional order",
-        "prior_credit": "Eric W. Weisstein entered the conjecture in revision twenty on July 25, 2026. Open Math Agents credits max-otc for its Lean statement. L-sky’s work in Open Math Agents pull request 302905 establishes genus three at order ten. From order eight it attains the Euler bound for residues zero, four, five, eight and nine modulo twelve, and for orders twelve times a positive integer plus one when that integer is not divisible by three. The reduction still needs the third and fourth groups. The question retains Weisstein’s original range."
-      },
       "reading": {
         "en": {
           "statement": "Let $G_n$ have vertices $1,\\ldots,n$, with $i$ and $j$ adjacent exactly when $|i-j|>1$. Thus $G_n$ is obtained from $K_n$ by deleting the edges of a spanning path. Write $a(n)$ for the least genus of a closed connected orientable surface in which $G_n$ embeds without crossings. Put $B(n)=\\left\\lceil\\frac{n^2-9n+14}{12}\\right\\rceil$.\n\nIs $a(10)=3$, with $a(n)=B(n)$ for every integer $n\\ge8$ other than $10$?",
@@ -35,7 +23,43 @@
           "title": "Weisstein 关于路径补图可定向亏格的猜想",
           "value": "当顶点数为十时，公式给出二。猜想把这个例外单列，并要求从八阶起的其他每一阶都达到下界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Order eight is included. The exception is exactly ten, not its whole residue class. The expression uses rational division and an integer ceiling.",
+        "correspondence": {
+          "conclusion": "The minimum is three at ten and the stated ceiling at every other admissible order.",
+          "correspondence": "A zero-based label shifts both ends by one, preserving their distance. A permutation at each vertex fixes nonneighbors and puts all neighbors in one orbit, allowing a singleton. Turning from an incoming edge to its successor traces face orbits. An isolated vertex contributes one face. The adjacency quotient counts components. Summing Euler characteristics componentwise gives twice the vertex count minus the dart count plus twice the face count equal to four times the component count minus four times the total genus. The minimum requires attainment and comparison to every attainable value. Order eight is included. The exception is exactly ten, not its whole residue class. The expression uses rational division and an integer ceiling.",
+          "definitions": "Use the ordinary simple path on $n$ vertices. The surface is orientable, with genus $0$ for the sphere. The endpoints of the path are not joined by a further deleted edge.",
+          "hypotheses": "Every integer order at least eight.",
+          "reviewer": "site-review-DLIxVFRLkTt6qirrlWGSd4gSpcaI6OymOUbSoEMgnVU",
+          "scope": "Order eight is included. The exception is exactly ten, not its whole residue class. The expression uses rational division and an integer ceiling.",
+          "source_statement": "Let $G_n$ have vertices $1,\\ldots,n$, with $i$ and $j$ adjacent exactly when $|i-j|>1$. Thus $G_n$ is obtained from $K_n$ by deleting the edges of a spanning path. Write $a(n)$ for the least genus of a closed connected orientable surface in which $G_n$ embeds without crossings. Put $B(n)=\\left\\lceil\\frac{n^2-9n+14}{12}\\right\\rceil$.\n\nIs $a(10)=3$, with $a(n)=B(n)$ for every integer $n\\ge8$ other than $10$?"
+        },
+        "dependencies": "Finite permutations, cycle orbits, connected components, Euler characteristic and rational ceilings.",
+        "domains": "Use the ordinary simple path on $n$ vertices. The surface is orientable, with genus $0$ for the sphere. The endpoints of the path are not joined by a further deleted edge.",
+        "evidence": {
+          "audit_sha256": "6d41b8793f3a775ec5302a7fd89624cbdebe408b75a0844941a773945b6b34fb",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f51da11a1ba08d19e36f87c1ddc243e9f75b0ca57e66eabd2deb98f2fa4c5f1e"
+        },
+        "nonvacuity": "The first three requested genera are one, two and three.",
+        "preparer": "site-publication-be01adb60f55cb4ea06979a40bcc141439474954",
+        "reviewer": "site-review-DLIxVFRLkTt6qirrlWGSd4gSpcaI6OymOUbSoEMgnVU",
+        "source_sha256": "61e6ac328177c3d90306c76b9bc22011043f9f6c50004f91b537398bbf155997",
+        "target_digest": "e8829f2a3aa6192aff99a009a3935bec7961bb67ff11558720d9e61530cf2aac"
+      },
+      "source": {
+        "authors": [
+          "Eric W. Weisstein"
+        ],
+        "locator": "OEIS A393289, revision 27, lines 3 to 5, genus of the path complement, conjecture and exceptional order",
+        "path": "README.md",
+        "prior_credit": "Eric W. Weisstein entered the conjecture in revision twenty on July 25, 2026. Open Math Agents credits max-otc for its Lean statement. L-sky’s work in Open Math Agents pull request 302905 establishes genus three at order ten. From order eight it attains the Euler bound for residues zero, four, five, eight and nine modulo twelve, and for orders twelve times a positive integer plus one when that integer is not divisible by three. The reduction still needs the third and fourth groups. The question retains Weisstein’s original range.",
+        "revision": "be01adb60f55cb4ea06979a40bcc141439474954",
+        "sha256": "61e6ac328177c3d90306c76b9bc22011043f9f6c50004f91b537398bbf155997"
+      },
+      "state": "ready",
+      "target_digest": "e8829f2a3aa6192aff99a009a3935bec7961bb67ff11558720d9e61530cf2aac"
     }
   }
 }
